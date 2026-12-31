@@ -1,6 +1,8 @@
 #!/bin/bash
 
-IMAGE=pgautoupgrade/pgautoupgrade:17-bookworm
+#IMAGE=pgautoupgrade/pgautoupgrade:17-bookworm
+#IMAGE=pgautoupgrade/pgautoupgrade:18-trixie
+IMAGE=pgautoupgrade/pgautoupgrade:19-trixie
 docker pull $IMAGE
 
 umask 077
